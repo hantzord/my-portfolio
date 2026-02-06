@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enigma | Works</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/main.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 'oswald': ['Oswald', 'sans-serif'], 'inter': ['Inter', 'sans-serif'] },
+                    letterSpacing: { 'widest-xl': '0.25em' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0a0a0a] text-white font-inter">
+    <div class="noise-overlay"></div>
+    <div id="transition-overlay">
+         <div class="text-white font-oswald text-4xl tracking-widest animate-pulse">JUNJI</div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 px-6 py-6 flex justify-between items-center navbar-container pointer-events-none">
+        <div class="pointer-events-auto flex items-center gap-12">
+            <div class="hidden md:flex gap-8 text-xs font-inter tracking-[0.2em] uppercase">
+                <a href="../../index.html" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                <a href="works.html" class="text-white font-bold">FEATURED WORKS</a>
+                <a href="about.html" class="text-gray-400 hover:text-white transition-colors">About</a>
+            </div>
+            <a href="../../index.html" class="md:hidden text-lg font-oswald tracking-widest text-white">JUNJI</a>
+        </div>
+        <div class="pointer-events-auto flex items-center gap-4">
+            <span class="hidden md:block text-[10px] tracking-widest text-gray-500">PORTFOLIO 2026</span>
+            <button id="menu-toggle" class="md:hidden group flex items-center gap-2 focus:outline-none">
+                <span id="menu-icon" class="text-[10px] tracking-widest text-white border border-white/30 px-2 py-1">MENU</span>
+            </button>
+        </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <nav class="flex flex-col items-center gap-8">
+            <a href="../../index.html" class="mobile-nav-link">Home</a>
+            <a href="works.html" class="mobile-nav-link">Works</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+        </nav>
+    </div>
+
+    <!-- WORKS CONTENT -->
+    <main class="min-h-screen pt-32 pb-20 container mx-auto px-6 max-w-6xl">
+        
+        <div class="flex items-end justify-between mb-20 border-b border-white/20 pb-4">
+            <h1 class="text-5xl md:text-8xl font-oswald uppercase leading-none">Featured<br>Works</h1>
+            <span class="hidden md:block text-sm font-inter tracking-widest mb-2">2023 — 2026</span>
+        </div>
+
+        <!-- Project List (Video Left | Image Right Layout) -->
+        <div class="space-y-32">
+            
+            <!-- Project 01 -->
+            <article class="group border-b border-white/10 pb-12 cursor-pointer">
+                <!-- Project Header -->
+                <div class="flex flex-col md:flex-row justify-between md:items-end mb-8">
+                    <div class="mb-4 md:mb-0">
+                        <span class="text-xs font-oswald text-gray-500 tracking-widest block mb-1">01 / WEB DESIGN</span>
+                        <h2 class="text-4xl md:text-5xl font-oswald uppercase text-white">E-Commerce Dark</h2>
+                    </div>
+                    <div class="flex gap-2 text-[10px] font-inter uppercase tracking-wider text-gray-500 self-start md:self-end">
+                        <span class="border border-white/20 px-3 py-1">React</span>
+                        <span class="border border-white/20 px-3 py-1">Tailwind</span>
+                        <span class="border border-white/20 px-3 py-1">GSAP</span>
+                    </div>
+                </div>
+
+                <!-- Media Grid -->
+                <div class="grid md:grid-cols-2 gap-4 md:gap-8 mb-6">
+                    <!-- Left: Video Preview -->
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                            <span class="text-xs font-oswald tracking-widest text-gray-700">[ VIDEO/MP4 PLACEHOLDER ]</span>
+                        </div>
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 relative z-10">
+                            <!-- Adjusted relative path for assets -->
+                            <source src="../assets/videos/project1-demo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <!-- Right: Static Image -->
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                        <img src="../assets/images/project1.png" class="w-full h-full object-cover filter-distressed group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/800x450/1a1a1a/FFF?text=STATIC+IMAGE'">
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="flex justify-between items-start">
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-2xl">
+                        A fully responsive e-commerce platform with a focused dark aesthetic. The video demonstrates the micro-interaction animations on product cards, while the image showcases the layout grid system.
+                    </p>
+                    <span class="hidden md:inline-block text-xl group-hover:translate-x-2 transition-transform duration-300 text-white">→</span>
+                </div>
+            </article>
+
+            <!-- Project 02 -->
+            <article class="group border-b border-white/10 pb-12 cursor-pointer">
+                <div class="flex flex-col md:flex-row justify-between md:items-end mb-8">
+                    <div class="mb-4 md:mb-0">
+                        <span class="text-xs font-oswald text-gray-500 tracking-widest block mb-1">02 / ILLUSTRATION</span>
+                        <h2 class="text-4xl md:text-5xl font-oswald uppercase text-white">Manga Concept</h2>
+                    </div>
+                    <div class="flex gap-2 text-[10px] font-inter uppercase tracking-wider text-gray-500 self-start md:self-end">
+                        <span class="border border-white/20 px-3 py-1">Procreate</span>
+                        <span class="border border-white/20 px-3 py-1">Photoshop</span>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4 md:gap-8 mb-6">
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                            <span class="text-xs font-oswald tracking-widest text-gray-700">[ TIMELAPSE VIDEO ]</span>
+                        </div>
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 relative z-10">
+                            <source src="../assets/videos/project2-demo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                        <img src="../assets/images/project2.png" class="w-full h-full object-cover filter-distressed group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/800x450/1a1a1a/FFF?text=STATIC+IMAGE'">
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-start">
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-2xl">
+                        Process timelapse of digital inking techniques inspired by classic horror manga. Showcasing the detailed cross-hatching workflow and final composition.
+                    </p>
+                    <span class="hidden md:inline-block text-xl group-hover:translate-x-2 transition-transform duration-300 text-white">→</span>
+                </div>
+            </article>
+
+            <!-- Project 03 -->
+            <article class="group border-b border-white/10 pb-12 cursor-pointer">
+                <div class="flex flex-col md:flex-row justify-between md:items-end mb-8">
+                    <div class="mb-4 md:mb-0">
+                        <span class="text-xs font-oswald text-gray-500 tracking-widest block mb-1">03 / INTERACTIVE</span>
+                        <h2 class="text-4xl md:text-5xl font-oswald uppercase text-white">WebGL Portfolio</h2>
+                    </div>
+                    <div class="flex gap-2 text-[10px] font-inter uppercase tracking-wider text-gray-500 self-start md:self-end">
+                        <span class="border border-white/20 px-3 py-1">Three.js</span>
+                        <span class="border border-white/20 px-3 py-1">WebGL</span>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4 md:gap-8 mb-6">
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                         <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                            <span class="text-xs font-oswald tracking-widest text-gray-700">[ INTERACTION DEMO ]</span>
+                        </div>
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500 relative z-10">
+                            <source src="../assets/videos/project3-demo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="aspect-video bg-[#111] overflow-hidden relative border border-white/10 group-hover:border-white/30 transition-colors">
+                        <img src="../assets/images/project3.png" class="w-full h-full object-cover filter-distressed group-hover:scale-105 transition-transform duration-700" onerror="this.src='https://placehold.co/800x450/1a1a1a/FFF?text=STATIC+IMAGE'">
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-start">
+                    <p class="text-gray-400 text-sm leading-relaxed max-w-2xl">
+                        Experimental portfolio concept using Three.js for 3D navigation. The video highlights the fluid camera movements and shader distortion effects.
+                    </p>
+                    <span class="hidden md:inline-block text-xl group-hover:translate-x-2 transition-transform duration-300 text-white">→</span>
+                </div>
+            </article>
+
+        </div>
+
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-white/10 bg-black">
+        <div class="container mx-auto px-6 text-center">
+             <h2 class="text-3xl font-oswald uppercase mb-4">Ready for Collaboration?</h2>
+             <a href="mailto:email@example.com" class="text-gray-400 hover:text-white transition-colors">hello@yourportfolio.com</a>
+        </div>
+    </footer>
+
+    <script src="../javascripts/main.js"></script>
+</body>
+</html>

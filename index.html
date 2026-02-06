@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enigma | Home</title>
+    <meta name="description" content="Portfolio | Junji Ito Aesthetic">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles/main.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'oswald': ['Oswald', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    letterSpacing: { 'widest-xl': '0.25em' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0a0a0a] text-white font-inter">
+
+    <!-- Global Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Page Transition Overlay -->
+    <div id="transition-overlay">
+        <!-- Path adjusted for root -->
+        <div class="w-[150vw] h-[150vw] absolute bg-[url('./src/assets/images/spiral-overlay.png')] bg-contain bg-center opacity-10 animate-spin-slow"></div>
+        <div class="text-white font-oswald text-4xl tracking-widest relative z-10 animate-pulse">JUNJI</div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 px-6 py-6 flex justify-between items-center navbar-container pointer-events-none">
+        
+        <!-- Logo / Left Nav -->
+        <div class="pointer-events-auto flex items-center gap-12">
+            <!-- Desktop Links -->
+            <div class="hidden md:flex gap-8 text-xs font-inter tracking-[0.2em] uppercase">
+                <a href="index.html" class="text-white font-bold">Home</a>
+                <!-- Updated paths to src/pages/ -->
+                <a href="src/pages/works.html" class="text-gray-400 hover:text-white transition-colors">FEATURED WORKS</a>
+                <a href="src/pages/about.html" class="text-gray-400 hover:text-white transition-colors">About</a>
+            </div>
+            <!-- Mobile Logo -->
+            <a href="index.html" class="md:hidden text-lg font-oswald tracking-widest text-white">JUNJI</a>
+        </div>
+
+        <!-- Right Nav / Menu Toggle -->
+        <div class="pointer-events-auto flex items-center gap-4">
+            <span class="hidden md:block text-[10px] tracking-widest text-gray-500">PORTFOLIO 2026</span>
+            
+            <button id="menu-toggle" class="md:hidden group flex items-center gap-2 focus:outline-none">
+                <span id="menu-icon" class="text-[10px] tracking-widest text-white border border-white/30 px-2 py-1">MENU</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <nav class="flex flex-col items-center gap-8">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="src/pages/works.html" class="mobile-nav-link">Works</a>
+            <a href="src/pages/about.html" class="mobile-nav-link">About</a>
+        </nav>
+        <div class="absolute bottom-10 text-gray-500 text-xs tracking-widest uppercase">
+            © 2026 The Portfolio
+        </div>
+    </div>
+    
+    <!-- MAIN HERO SECTION -->
+    <main class="min-h-screen relative overflow-hidden flex items-center pt-20">
+        
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-80 z-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black opacity-80 z-0"></div>
+
+        <div class="container mx-auto px-6 relative z-10 w-full h-full flex flex-col md:flex-row items-center justify-between">
+            
+            <!-- Left Side -->
+            <div class="md:w-7/12 relative md:pl-12 lg:pl-24 z-20 mt-10 md:mt-0">
+                
+                <!-- Decoration -->
+                <div class="hidden md:block absolute -top-24 left-10 w-64 h-16 overflow-hidden border border-white/20 filter-distressed transform -rotate-1">
+                     <div class="w-full h-full bg-gray-900 flex items-center justify-center text-xs text-gray-600">EYES STRIP</div>
+                    <img src="./src/assets/images/home-banner.png" class="w-full h-full object-cover absolute top-0 left-0" onerror="this.style.display='none'">
+                </div>
+
+                <div class="mb-10">
+                     <span class="block font-oswald text-xl text-gray-500 mb-2 tracking-widest uppercase">A Quiet Collection of...</span>
+                     <h1 class="font-oswald text-[15vw] md:text-[8rem] leading-[0.85] text-white uppercase font-medium">
+                        ALFIAN NUR<br>
+                        <span class="ml-[2ch]">FAZAR RIZKY</span>
+                    </h1>
+                </div>
+
+                <div class="md:ml-[8rem] max-w-md border-l border-white/30 pl-6">
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed font-inter mb-8">
+                        Focused on web development and exploration in artificial intelligence.
+                        <strong>Currently looking for work 💻.</strong>
+                    </p>
+
+                    <a href="src/pages/works.html" class="inline-flex items-center gap-4 text-sm font-oswald tracking-[0.2em] border-b border-white pb-1 hover:text-gray-300 hover:border-gray-500 transition-all">
+                        VIEW FEATURED WORKS 
+                        <span class="text-lg">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side (Character) -->
+            <div class="md:w-5/12 h-[50vh] md:h-screen relative flex items-end justify-center pointer-events-none">
+                 <img src="./src/assets/images/home.png" alt="Character" class="max-h-[85%] md:max-h-[90%] object-contain filter-distressed drop-shadow-2xl opacity-90" onerror="this.src='https://placehold.co/600x800/transparent/FFF?text='">
+            </div>
+
+        </div>
+    </main>
+
+    <script src="./src/javascripts/main.js"></script>
+</body>
+</html>
