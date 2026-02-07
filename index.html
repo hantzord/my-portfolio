@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enigma | Home</title>
+    <title>Alfian Nur F R | Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="./src/assets/images/favicon.svg">
     <meta name="description" content="Portfolio | Junji Ito Aesthetic">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,30 +32,42 @@
 
     <!-- Page Transition Overlay -->
     <div id="transition-overlay">
-        <!-- Path adjusted for root -->
-        <div class="w-[150vw] h-[150vw] absolute bg-[url('./src/assets/images/spiral-overlay.png')] bg-contain bg-center opacity-10 animate-spin-slow"></div>
-        <div class="text-white font-oswald text-4xl tracking-widest relative z-10 animate-pulse">JUNJI</div>
+         <div class="transition-content">INITIALIZING...</div>
     </div>
 
     <!-- NAVBAR -->
-    <nav class="fixed top-0 left-0 w-full z-50 px-6 py-6 flex justify-between items-center navbar-container pointer-events-none">
+    <nav class="fixed top-0 left-0 w-full z-[100] px-6 py-6 flex justify-between items-center navbar-container pointer-events-none">
         
         <!-- Logo / Left Nav -->
         <div class="pointer-events-auto flex items-center gap-12">
             <!-- Desktop Links -->
             <div class="hidden md:flex gap-8 text-xs font-inter tracking-[0.2em] uppercase">
-                <a href="index.html" class="text-white font-bold">Home</a>
+                <a href="index.html" class="text-white font-bold hover-jitter">Home</a>
                 <!-- Updated paths to src/pages/ -->
-                <a href="src/pages/works.html" class="text-gray-400 hover:text-white transition-colors">FEATURED WORKS</a>
-                <a href="src/pages/about.html" class="text-gray-400 hover:text-white transition-colors">About</a>
+                <a href="src/pages/works.html" class="text-gray-400 hover:text-white transition-colors hover-jitter">FEATURED WORKS</a>
+                <a href="src/pages/about.html" class="text-gray-400 hover:text-white transition-colors hover-jitter">About</a>
             </div>
             <!-- Mobile Logo -->
-            <a href="index.html" class="md:hidden text-lg font-oswald tracking-widest text-white">JUNJI</a>
+            <a href="index.html" class="md:hidden text-lg font-oswald tracking-widest text-white hover-jitter">JUNJI</a>
         </div>
 
         <!-- Right Nav / Menu Toggle -->
-        <div class="pointer-events-auto flex items-center gap-4">
-            <span class="hidden md:block text-[10px] tracking-widest text-gray-500">PORTFOLIO 2026</span>
+        <div class="pointer-events-auto flex items-center gap-6">
+            <!-- Social Icons (Desktop) -->
+            <div class="hidden md:flex items-center gap-5 text-gray-400">
+                <a href="https://www.linkedin.com/in/alfiannfr/" target="_blank" class="hover:text-white transition-colors" title="LinkedIn">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://github.com/hantzord" target="_blank" class="hover:text-white transition-colors" title="GitHub">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <a href="mailto:alfian.nur.fr@gmail.com" class="hover:text-white transition-colors" title="Email">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-11.179l4.623 5.467zm-4.488-6.353h19.73l-9.865 11.666-9.865-11.666zm10.933 6.353l4.623-5.467v11.179l-4.623-5.712zm-9.086 6.307l2.805 3.315-3.568 4.451h-1.284l2.047-7.766zm8.03 0l6.766 7.766h-1.284l-3.568-4.451 2.805-3.315zm-.935 1.106l-2.088-2.469-2.088 2.469 4.176-7.391v7.391z"/></svg>
+                </a>
+                <a href="https://wa.me/6285960519315" target="_blank" class="hover:text-white transition-colors" title="WhatsApp">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                </a>
+            </div>
             
             <button id="menu-toggle" class="md:hidden group flex items-center gap-2 focus:outline-none">
                 <span id="menu-icon" class="text-[10px] tracking-widest text-white border border-white/30 px-2 py-1">MENU</span>
@@ -69,52 +82,56 @@
             <a href="src/pages/works.html" class="mobile-nav-link">Works</a>
             <a href="src/pages/about.html" class="mobile-nav-link">About</a>
         </nav>
-        <div class="absolute bottom-10 text-gray-500 text-xs tracking-widest uppercase">
-            © 2026 The Portfolio
+        
+        <!-- Mobile Social Icons -->
+        <div class="absolute bottom-20 flex gap-8 text-gray-400">
+            <a href="https://www.linkedin.com/in/alfiannfr/" class="hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+            <a href="https://github.com/hantzord" class="hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+            <a href="mailto:alfian.nur.fr@gmail.com" class="hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-11.179l4.623 5.467zm-4.488-6.353h19.73l-9.865 11.666-9.865-11.666zm10.933 6.353l4.623-5.467v11.179l-4.623-5.712zm-9.086 6.307l2.805 3.315-3.568 4.451h-1.284l2.047-7.766zm8.03 0l6.766 7.766h-1.284l-3.568-4.451 2.805-3.315zm-.935 1.106l-2.088-2.469-2.088 2.469 4.176-7.391v7.391z"/></svg></a>
+            <a href="https://wa.me/6285960519315" class="hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+        </div>
+        
+        <div class="absolute bottom-6 text-gray-600 text-[10px] tracking-widest uppercase">
+            © 2026 Alfian Nur Fazar Rizky
         </div>
     </div>
     
     <!-- MAIN HERO SECTION -->
-    <main class="min-h-screen relative overflow-hidden flex items-center pt-20">
+    <main class="h-screen relative overflow-hidden flex items-center pt-16 md:pt-0">
         
         <div class="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black opacity-80 z-0"></div>
         <div class="absolute inset-0 bg-gradient-to-b from-black via-transparent to-black opacity-80 z-0"></div>
 
-        <div class="container mx-auto px-6 relative z-10 w-full h-full flex flex-col md:flex-row items-center justify-between">
+        <div class="container mx-auto px-6 relative z-10 w-full h-full flex flex-col md:flex-row items-center justify-center md:justify-between pt-24 pb-12 md:py-0 gap-8 md:gap-0">
             
             <!-- Left Side -->
-            <div class="md:w-7/12 relative md:pl-12 lg:pl-24 z-20 mt-10 md:mt-0">
-                
-                <!-- Decoration -->
-                <div class="hidden md:block absolute -top-24 left-10 w-64 h-16 overflow-hidden border border-white/20 filter-distressed transform -rotate-1">
-                     <div class="w-full h-full bg-gray-900 flex items-center justify-center text-xs text-gray-600">EYES STRIP</div>
-                    <img src="./src/assets/images/home-banner.png" class="w-full h-full object-cover absolute top-0 left-0" onerror="this.style.display='none'">
-                </div>
-
-                <div class="mb-10">
-                     <span class="block font-oswald text-xl text-gray-500 mb-2 tracking-widest uppercase">A Quiet Collection of...</span>
-                     <h1 class="font-oswald text-[15vw] md:text-[8rem] leading-[0.85] text-white uppercase font-medium">
+            <div class="w-full md:w-7/12 relative md:pl-12 lg:pl-24 z-20 flex flex-col justify-center text-center md:text-left">
+                <div class="mb-4 md:mb-10">
+                     <span class="block font-oswald text-sm md:text-xl text-gray-500 mb-1 tracking-widest uppercase">A Quiet Collection of...</span>
+                     <h1 class="font-oswald text-[10vw] md:text-[8rem] leading-[0.85] text-white uppercase font-medium">
                         ALFIAN NUR<br>
-                        <span class="ml-[2ch]">FAZAR RIZKY</span>
+                        <span class="md:ml-[2ch]">FAZAR RIZKY</span>
                     </h1>
                 </div>
 
-                <div class="md:ml-[8rem] max-w-md border-l border-white/30 pl-6">
-                    <p class="text-gray-400 text-sm md:text-base leading-relaxed font-inter mb-8">
-                        Focused on web development and exploration in artificial intelligence.
-                        <strong>Currently looking for work 💻.</strong>
-                    </p>
-
-                    <a href="src/pages/works.html" class="inline-flex items-center gap-4 text-sm font-oswald tracking-[0.2em] border-b border-white pb-1 hover:text-gray-300 hover:border-gray-500 transition-all">
+                <div class="md:ml-[8rem] max-w-sm md:max-w-md flex flex-col items-center md:items-start gap-4 md:gap-6 mx-auto md:mx-0">
+                    <!-- Bio Section (Left Border) -->
+                    <div class="border-l-2 border-white pl-4 md:pl-6 py-1 text-left">
+                        <p class="text-gray-300 text-xs md:text-base leading-relaxed font-inter line-clamp-2 md:line-clamp-none">
+                            <span id="typewriter-text"></span><span class="animate-pulse text-white font-bold ml-1">_</span>
+                        </p>
+                    </div>
+                    
+                    <a href="src/pages/works.html" class="inline-flex items-center gap-4 text-xs md:text-sm font-oswald tracking-[0.2em] border-b border-white pb-1 hover:text-gray-300 hover:border-gray-500 transition-all">
                         VIEW FEATURED WORKS 
-                        <span class="text-lg">→</span>
+                        <span class="text-base md:text-lg">→</span>
                     </a>
                 </div>
             </div>
 
             <!-- Right Side (Character) -->
-            <div class="md:w-5/12 h-[50vh] md:h-screen relative flex items-end justify-center pointer-events-none">
-                 <img src="./src/assets/images/home.png" alt="Character" class="max-h-[85%] md:max-h-[90%] object-contain filter-distressed drop-shadow-2xl opacity-90" onerror="this.src='https://placehold.co/600x800/transparent/FFF?text='">
+            <div class="w-full md:w-5/12 h-[35vh] md:h-full relative flex items-end justify-center overflow-hidden">
+                 <img src="./src/assets/images/makima.webp" alt="Character" class="h-full md:max-h-[90%] w-auto object-contain filter-distressed drop-shadow-2xl opacity-90" onerror="this.src='https://placehold.co/600x800/transparent/FFF?text='">
             </div>
 
         </div>
